@@ -1,0 +1,46 @@
+/* Center form on page (below navbar) */
+.form-container {
+  min-height: calc(100vh - 70px); /* adjust navbar height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f7fa;
+}
+
+/* Card styling */
+.card {
+  width: 100%;
+  max-width: 380px;   /* 👈 controls input width */
+  padding: 30px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Input styling */
+.input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  font-size: 15px;
+}
+
+/* Button styling */
+.button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+}
+
+/* Success button */
+.button.success {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}

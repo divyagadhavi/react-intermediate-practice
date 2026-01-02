@@ -1,0 +1,58 @@
+.about-container {
+    min-height: 90vh;
+    background-color: #ede9e3;
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+  }
+  
+  .about-content {
+    max-width: 1000px;
+    text-align: center;
+  }
+  
+  .about-content h1 {
+    font-size: 52px;
+    color: #2f2f2f;
+    font-family: "Georgia", serif;
+  }
+  
+  .subtitle {
+    margin-top: 15px;
+    font-size: 18px;
+    color: #6b6b6b;
+  }
+  
+  /* Cards */
+  .about-cards {
+    margin-top: 60px;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .about-card {
+    background-color: #ffffff;
+    width: 280px;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+  }
+  
+  .about-card:hover {
+    transform: translateY(-8px);
+  }
+  
+  .about-card h3 {
+    color: #1f1f1f;
+    margin-bottom: 10px;
+  }
+  
+  .about-card p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  

@@ -1,0 +1,43 @@
+.home-container {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ede9e3;
+  padding: 40px;
+  gap: 60px;
+}
+
+/* LEFT SIDE */
+.home-left {
+  position: relative;
+}
+
+.image-box {
+  background-color: #d8cfc4;
+  border-radius: 200px 200px 0 0;
+  padding: 40px;
+}
+
+.image-box img {
+  width: 260px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* RIGHT SIDE */
+.home-right h1 {
+  font-size: 64px;
+  font-weight: 500;
+  color: #2f2f2f;
+  line-height: 1.1;
+  font-family: "Georgia", serif;
+}
+
+.home-right p {
+  margin-top: 20px;
+  max-width: 420px;
+  font-size: 18px;
+  color: #555;
+}
+

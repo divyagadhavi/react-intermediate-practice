@@ -1,0 +1,19 @@
+.btn {
+  width: 300px;   /* same as input */
+  margin: 15px auto 0;
+  display: block;
+  padding: 12px;
+  border-radius: 25px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.btn.success {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: white;
+}
+
+.btn.success:hover {
+  transform: scale(1.03);
+}

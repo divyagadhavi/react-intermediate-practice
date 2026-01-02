@@ -1,0 +1,19 @@
+/* Input wrapper fix */
+.input {
+  width: 100%;
+  max-width: 300px;   /* 👈 limits input width */
+  padding: 12px 14px;
+  margin: 10px auto;  /* 👈 center input */
+  display: block;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  transition: all 0.25s ease;
+}
+
+/* Focus effect */
+.input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
